@@ -1,4 +1,4 @@
-{"fetched":"2026-12-12T06:15:38.174Z","complete":true,"prs":[
+{"fetched":"2026-12-13T06:15:46.460Z","complete":true,"prs":[
 {"number":100000,"author":"veryayskiy","bot":false,"state":"merged","title":"fix: bk settings"},
 {"number":100001,"author":"sakce","bot":false,"state":"closed","title":"feat(games): add Ship It, a game about landing a pull request"},
 {"number":100002,"author":"posthog[bot]","bot":true,"state":"merged","title":"fix(linear): sync archived records instead of dropping them"},
@@ -30664,7 +30664,7 @@
 {"number":133244,"author":"DanielVisca","bot":false,"state":"merged","title":"feat(metrics): fill $__range in promql queries"},
 {"number":133245,"author":"DanielVisca","bot":false,"state":"merged","title":"fix(metrics): flag histogram quantiles that merge bucket layouts"},
 {"number":133246,"author":"DanielVisca","bot":false,"state":"merged","title":"feat(metrics): drop all-zero series for MCP and add a series limit to query-metrics"},
-{"number":133247,"author":"posthog[bot]","bot":true,"state":"open","title":"fix(logs): preserve attribute presence filters"},
+{"number":133247,"author":"posthog[bot]","bot":true,"state":"closed","title":"fix(logs): preserve attribute presence filters"},
 {"number":133248,"author":"DanielVisca","bot":false,"state":"merged","title":"fix(metrics): leave the trailing partial bucket out of anomaly stats"},
 {"number":133249,"author":"DanielVisca","bot":false,"state":"merged","title":"feat(logs): split JSON key-set patterns by their message field"},
 {"number":133250,"author":"DanielVisca","bot":false,"state":"merged","title":"feat(metrics): let stat tiles hide the graph"},
@@ -46547,7 +46547,7 @@
 {"number":150355,"author":"thmsobrmlr","bot":false,"state":"closed","title":"fix(hogql): pass the requesting user to request-path hogql queries"},
 {"number":150356,"author":"thmsobrmlr","bot":false,"state":"closed","title":"chore(security): require a user on hogql queries in api modules"},
 {"number":150358,"author":"thmsobrmlr","bot":false,"state":"closed","title":"fix(security): quote formula triggers after separators in spreadsheet cells"},
-{"number":150359,"author":"pauldambra","bot":false,"state":"draft","title":"fix(dashboards): stop refresh listeners after unmount"},
+{"number":150359,"author":"pauldambra","bot":false,"state":"open","title":"fix(dashboards): stop refresh listeners after unmount"},
 {"number":150360,"author":"pauldambra","bot":false,"state":"open","title":"chore(tests): settle home dashboard background requests"},
 {"number":150362,"author":"VojtechBartos","bot":false,"state":"closed","title":"feat(slack-app): add slack's native stop button for the agent"},
 {"number":150364,"author":"tatoalo","bot":false,"state":"closed","title":"feat(tasks): add bounded sandbox GitHub API helper"},
@@ -46575,6 +46575,11 @@
 {"number":150399,"author":"davidcelekli","bot":false,"state":"open","title":"fix(hogvm): give python vm date results the offset of their own date"},
 {"number":150402,"author":"ThanhNguyxn07","bot":false,"state":"open","title":"fix(oauth): add a log out link to the consent screen"},
 {"number":150403,"author":"anoubhav","bot":false,"state":"open","title":"fix(reddit-ads): stop requesting app-install fields reddit rejects"},
-{"number":150406,"author":"pauldambra","bot":false,"state":"draft","title":"fix(api): reduce query compilation time for session user lookups"},
-{"number":150407,"author":"polnikale","bot":false,"state":"open","title":"feat(cdp): send selected events to Sequenzy email sequences"}
+{"number":150406,"author":"pauldambra","bot":false,"state":"closed","title":"fix(api): reduce query compilation time for session user lookups"},
+{"number":150407,"author":"polnikale","bot":false,"state":"open","title":"feat(cdp): send selected events to Sequenzy email sequences"},
+{"number":150419,"author":"pauldambra","bot":false,"state":"closed","title":"fix(signals): reuse the authenticated user and team for inbox status"},
+{"number":150420,"author":"pauldambra","bot":false,"state":"closed","title":"fix(api): reduce query compilation work for team lookups"},
+{"number":150421,"author":"pauldambra","bot":false,"state":"closed","title":"fix(projects): batch primary team reads for project lists"},
+{"number":150422,"author":"arnavsharma93","bot":false,"state":"open","title":"fix(surveys): stop a stale editor save from deleting newer changes"},
+{"number":150423,"author":"fercgomes","bot":false,"state":"closed","title":"fix(toolbar): validate JSON request bodies before reading fields"}
 ]}
