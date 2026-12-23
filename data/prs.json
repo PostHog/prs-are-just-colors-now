@@ -1,4 +1,4 @@
-{"fetched":"2026-12-22T06:13:25.010Z","complete":true,"prs":[
+{"fetched":"2026-12-23T06:12:47.151Z","complete":true,"prs":[
 {"number":100000,"author":"veryayskiy","bot":false,"state":"merged","title":"fix: bk settings"},
 {"number":100001,"author":"sakce","bot":false,"state":"closed","title":"feat(games): add Ship It, a game about landing a pull request"},
 {"number":100002,"author":"posthog[bot]","bot":true,"state":"merged","title":"fix(linear): sync archived records instead of dropping them"},
@@ -43923,7 +43923,7 @@
 {"number":147554,"author":"Gilbert09","bot":false,"state":"merged","title":"fix(redshift): stop retrying discovery on ssl exchange error response"},
 {"number":147555,"author":"Gilbert09","bot":false,"state":"merged","title":"fix(redshift): classify ssl-exchange connect errors as retryable"},
 {"number":147556,"author":"trunk-io[bot]","bot":true,"state":"closed","title":"trunk-merge/pr-141718/9e39331e-316b-4af8-a5d5-2561d7f7b7c9-bisection"},
-{"number":147557,"author":"z0br0wn","bot":false,"state":"open","title":"feat(cdp): add a setting to re-read persons through changelog followers"},
+{"number":147557,"author":"z0br0wn","bot":false,"state":"closed","title":"feat(cdp): add a setting to re-read persons through changelog followers"},
 {"number":147559,"author":"posthog[bot]","bot":true,"state":"closed","title":"fix(insights): drop the non-null default from annotationsStyle"},
 {"number":147560,"author":"trunk-io[bot]","bot":true,"state":"closed","title":"trunk-merge/pr-147518/fcbc45b1-4744-478d-8513-669177046bd9-bisection"},
 {"number":147561,"author":"trunk-io[bot]","bot":true,"state":"closed","title":"trunk-merge/pr-146624/c5774758-8f85-4569-b708-dcba265f29df"},
@@ -45558,7 +45558,7 @@
 {"number":149300,"author":"trunk-io[bot]","bot":true,"state":"closed","title":"trunk-merge/pr-147813/d31a9d5e-4f48-4f5a-ae7b-3f4bd79cb917"},
 {"number":149301,"author":"trunk-io[bot]","bot":true,"state":"closed","title":"trunk-merge/pr-148277/4009c7cf-5746-4f30-a454-bf8f3f73c88e"},
 {"number":149302,"author":"jurem-ph","bot":false,"state":"closed","title":"chore(ingestion): remove the turbo ingestion lane"},
-{"number":149303,"author":"z0br0wn","bot":false,"state":"open","title":"chore(persons): drop the person tombstone publish queue table"},
+{"number":149303,"author":"z0br0wn","bot":false,"state":"closed","title":"chore(persons): drop the person tombstone publish queue table"},
 {"number":149304,"author":"estefaniarabadan","bot":false,"state":"closed","title":"fix(psycopg): make the binary-result refusal terminal"},
 {"number":149305,"author":"estefaniarabadan","bot":false,"state":"closed","title":"fix(psycopg): check the copy format and test every refusal path"},
 {"number":149306,"author":"MattPua","bot":false,"state":"merged","title":"feat(dashboards): carry sql variables over when converting to v2"},
@@ -46251,7 +46251,7 @@
 {"number":150047,"author":"posthog[bot]","bot":true,"state":"closed","title":"fix(signals): check report access for scout slack and emission reports"},
 {"number":150048,"author":"Gilbert09","bot":false,"state":"closed","title":"fix(warehouse-sources): classify trino gateway timeouts as retryable"},
 {"number":150049,"author":"posthog[bot]","bot":true,"state":"closed","title":"fix(signals): never run autostart as a scout-picked reviewer"},
-{"number":150050,"author":"mcoll-posthog","bot":false,"state":"open","title":"fix(billing): write quota limits to the shared Redis in small batches"},
+{"number":150050,"author":"mcoll-posthog","bot":false,"state":"closed","title":"fix(billing): write quota limits to the shared Redis in small batches"},
 {"number":150051,"author":"arthurdedeus","bot":false,"state":"closed","title":"fix(customer-analytics): gate account matching properties on create"},
 {"number":150052,"author":"MattPua","bot":false,"state":"merged","title":"fix(dashboards): apply insight access to the dashboard delete and restore cascade"},
 {"number":150053,"author":"johncwaters","bot":false,"state":"merged","title":"fix(wizard): set up every warehouse source in the app"},
@@ -46648,5 +46648,9 @@
 {"number":150505,"author":"gewenyu99","bot":false,"state":"draft","title":"fix(wizard): preserve pull request edits on publish retries"},
 {"number":150507,"author":"kccrcodes","bot":false,"state":"open","title":"fix(hogvm): compute exact elapsed units in TypeScript dateDiff"},
 {"number":150510,"author":"wjlevan","bot":false,"state":"open","title":"fix(signals): recheck addressed reports on implementation retries"},
-{"number":150512,"author":"tmacam","bot":false,"state":"closed","title":"chore(deps): update ci and container node to 26.15.1"}
+{"number":150512,"author":"tmacam","bot":false,"state":"closed","title":"chore(deps): update ci and container node to 26.15.1"},
+{"number":150518,"author":"Square-4","bot":false,"state":"open","title":"feat(activity): resize columns in explore events"},
+{"number":150523,"author":"praveenbabuspb","bot":false,"state":"open","title":"fix(hog): give parallel symbol uploads time to share a slow link"},
+{"number":150526,"author":"basselsh02","bot":false,"state":"open","title":"fix(warehouse-sources): probe the MotherDuck merge key for duplicates"},
+{"number":150528,"author":"tonywonguf","bot":false,"state":"draft","title":"fix(alerts): flag a break from a flat baseline in the iqr detector"}
 ]}
