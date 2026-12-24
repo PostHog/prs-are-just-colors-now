@@ -1,4 +1,4 @@
-{"fetched":"2026-12-23T06:12:47.151Z","complete":true,"prs":[
+{"fetched":"2026-12-24T06:13:12.170Z","complete":true,"prs":[
 {"number":100000,"author":"veryayskiy","bot":false,"state":"merged","title":"fix: bk settings"},
 {"number":100001,"author":"sakce","bot":false,"state":"closed","title":"feat(games): add Ship It, a game about landing a pull request"},
 {"number":100002,"author":"posthog[bot]","bot":true,"state":"merged","title":"fix(linear): sync archived records instead of dropping them"},
@@ -29563,7 +29563,7 @@
 {"number":132043,"author":"trunk-io[bot]","bot":true,"state":"closed","title":"trunk-merge/pr-131917/b7575164-71ff-48b5-9f9f-b518058838a9"},
 {"number":132044,"author":"trunk-io[bot]","bot":true,"state":"closed","title":"trunk-merge/pr-131961/9fddadb5-f408-4dd2-8298-e60f1786a3f7"},
 {"number":132045,"author":"trunk-io[bot]","bot":true,"state":"closed","title":"trunk-merge/pr-131996/226cfd48-083e-4b65-b796-0c68c7f152cf"},
-{"number":132046,"author":"andrewm4894","bot":false,"state":"open","title":"fix(replay-vision): pause a scanner's scouts when it is disabled or deleted"},
+{"number":132046,"author":"andrewm4894","bot":false,"state":"closed","title":"fix(replay-vision): pause a scanner's scouts when it is disabled or deleted"},
 {"number":132048,"author":"trunk-io[bot]","bot":true,"state":"closed","title":"trunk-merge/pr-130249/0a01db96-ff4d-4c83-be74-998b3d5af347"},
 {"number":132049,"author":"cvolzer3","bot":false,"state":"merged","title":"chore(mobile): request the web analytics and live ota"},
 {"number":132050,"author":"dmarticus","bot":false,"state":"merged","title":"fix(inbox): explain usage limits when starting report tasks"},
@@ -46148,7 +46148,7 @@
 {"number":149933,"author":"thiagosalvatore","bot":false,"state":"closed","title":"fix(data-quality): run column checks that can leave their subject as their author"},
 {"number":149934,"author":"gantoine","bot":false,"state":"closed","title":"fix(caching): read anonymous cache keys through a plain data serializer"},
 {"number":149935,"author":"fercgomes","bot":false,"state":"closed","title":"fix(oauth): revoke tokens in both regions through the oauth proxy"},
-{"number":149936,"author":"fercgomes","bot":false,"state":"open","title":"fix(integrations): scope github setup callback reuse to accessible projects"},
+{"number":149936,"author":"fercgomes","bot":false,"state":"closed","title":"fix(integrations): scope github setup callback reuse to accessible projects"},
 {"number":149937,"author":"thiagosalvatore","bot":false,"state":"closed","title":"chore(alerts): lift warehouse alerts section into alerts_platform"},
 {"number":149938,"author":"trunk-io[bot]","bot":true,"state":"closed","title":"trunk-merge/pr-149738/67bf7825-cc3a-481b-bb1b-1e569f789df4"},
 {"number":149939,"author":"frankh","bot":false,"state":"closed","title":"fix(logs): stop cookie scrubbing from leaking the next header"},
@@ -46568,7 +46568,7 @@
 {"number":150390,"author":"Ranjeet2063","bot":false,"state":"open","title":"fix(cli): clean up npm postinstall tarball temp directory"},
 {"number":150391,"author":"hpouillot","bot":false,"state":"closed","title":"feat(error-tracking): refine slack alerts and mention assignees"},
 {"number":150392,"author":"Ranjeet2063","bot":false,"state":"open","title":"fix(capture-logs): return 503 on Kafka write failures and 413 for oversized batches"},
-{"number":150394,"author":"vjuux","bot":false,"state":"open","title":"fix(insights): keep the breakdown tag's close button visible with long labels"},
+{"number":150394,"author":"vjuux","bot":false,"state":"closed","title":"fix(insights): keep breakdown tag close button visible on long labels"},
 {"number":150396,"author":"fuziontech","bot":false,"state":"closed","title":"perf(ci): run the storybook build on a github-hosted runner"},
 {"number":150397,"author":"jackscotti","bot":false,"state":"open","title":"fix(conversations): stop logging end users' email addresses on restore and reply sends"},
 {"number":150398,"author":"SyedMoin-lab","bot":false,"state":"open","title":"fix(workflows): honor tracking settings on broadcast test emails"},
@@ -46652,5 +46652,11 @@
 {"number":150518,"author":"Square-4","bot":false,"state":"open","title":"feat(activity): resize columns in explore events"},
 {"number":150523,"author":"praveenbabuspb","bot":false,"state":"open","title":"fix(hog): give parallel symbol uploads time to share a slow link"},
 {"number":150526,"author":"basselsh02","bot":false,"state":"open","title":"fix(warehouse-sources): probe the MotherDuck merge key for duplicates"},
-{"number":150528,"author":"tonywonguf","bot":false,"state":"draft","title":"fix(alerts): flag a break from a flat baseline in the iqr detector"}
+{"number":150528,"author":"tonywonguf","bot":false,"state":"draft","title":"fix(alerts): flag a break from a flat baseline in the iqr detector"},
+{"number":150529,"author":"Ayushsingh0002","bot":false,"state":"draft","title":"fix(onboarding): correct laravel sdk setup instructions"},
+{"number":150531,"author":"v1r4t","bot":false,"state":"open","title":"fix(insights): show value labels on all series in trends charts"},
+{"number":150532,"author":"Ppp2048","bot":false,"state":"open","title":"fix(insights): keep long SQL breakdown tag close button visible"},
+{"number":150533,"author":"ChloeQuijano","bot":false,"state":"open","title":"feat(mcp-store): add Browserless to the MCP server catalog"},
+{"number":150536,"author":"Ppp2048","bot":false,"state":"open","title":"fix(cymbal): include message when frames are unusable and skip type-only matching"},
+{"number":150544,"author":"wangentong50-cmyk","bot":false,"state":"open","title":"fix(feature-flags): preserve large integers in payload editor"}
 ]}
