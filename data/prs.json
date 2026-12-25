@@ -1,4 +1,4 @@
-{"fetched":"2026-12-24T06:13:12.170Z","complete":true,"prs":[
+{"fetched":"2026-12-25T06:13:03.619Z","complete":true,"prs":[
 {"number":100000,"author":"veryayskiy","bot":false,"state":"merged","title":"fix: bk settings"},
 {"number":100001,"author":"sakce","bot":false,"state":"closed","title":"feat(games): add Ship It, a game about landing a pull request"},
 {"number":100002,"author":"posthog[bot]","bot":true,"state":"merged","title":"fix(linear): sync archived records instead of dropping them"},
@@ -46639,12 +46639,12 @@
 {"number":150495,"author":"ppmpreetham","bot":false,"state":"closed","title":"perf(kafka-deduplicator): keep event properties as raw json"},
 {"number":150496,"author":"anshitraj","bot":false,"state":"open","title":"fix(cdp): trim entries in the legacy property filter list"},
 {"number":150498,"author":"mydd7","bot":false,"state":"closed","title":"fix(conversations): accept tag names and lists in ticket filters"},
-{"number":150499,"author":"stevenk05","bot":false,"state":"draft","title":"fix(aio): price gemini 4 reasoning tokens"},
-{"number":150500,"author":"LeonxLJX","bot":false,"state":"open","title":"fix(ai): price reasoning tokens for all Gemini models (gemini-4-*, codenamed)"},
+{"number":150499,"author":"stevenk05","bot":false,"state":"closed","title":"fix(aio): price gemini 4 reasoning tokens"},
+{"number":150500,"author":"LeonxLJX","bot":false,"state":"closed","title":"fix(ai): price reasoning tokens for all Gemini models (gemini-4-*, codenamed)"},
 {"number":150501,"author":"mydd7","bot":false,"state":"closed","title":"fix(insights): return a user-facing error for malformed formulas"},
 {"number":150502,"author":"Ppp2048","bot":false,"state":"open","title":"fix(insights): preserve saved insights list back link in breadcrumbs"},
 {"number":150503,"author":"Ppp2048","bot":false,"state":"open","title":"fix(feature-flags): warn on ingestion-filtered auto-captured person properties"},
-{"number":150504,"author":"CJstate","bot":false,"state":"open","title":"Fix reasoning token pricing for Gemini 4 models"},
+{"number":150504,"author":"CJstate","bot":false,"state":"closed","title":"Fix reasoning token pricing for Gemini 4 models"},
 {"number":150505,"author":"gewenyu99","bot":false,"state":"draft","title":"fix(wizard): preserve pull request edits on publish retries"},
 {"number":150507,"author":"kccrcodes","bot":false,"state":"open","title":"fix(hogvm): compute exact elapsed units in TypeScript dateDiff"},
 {"number":150510,"author":"wjlevan","bot":false,"state":"open","title":"fix(signals): recheck addressed reports on implementation retries"},
@@ -46653,10 +46653,19 @@
 {"number":150523,"author":"praveenbabuspb","bot":false,"state":"open","title":"fix(hog): give parallel symbol uploads time to share a slow link"},
 {"number":150526,"author":"basselsh02","bot":false,"state":"open","title":"fix(warehouse-sources): probe the MotherDuck merge key for duplicates"},
 {"number":150528,"author":"tonywonguf","bot":false,"state":"draft","title":"fix(alerts): flag a break from a flat baseline in the iqr detector"},
-{"number":150529,"author":"Ayushsingh0002","bot":false,"state":"draft","title":"fix(onboarding): correct laravel sdk setup instructions"},
+{"number":150529,"author":"Ayushsingh0002","bot":false,"state":"open","title":"fix(onboarding): correct laravel sdk setup instructions"},
 {"number":150531,"author":"v1r4t","bot":false,"state":"open","title":"fix(insights): show value labels on all series in trends charts"},
 {"number":150532,"author":"Ppp2048","bot":false,"state":"open","title":"fix(insights): keep long SQL breakdown tag close button visible"},
 {"number":150533,"author":"ChloeQuijano","bot":false,"state":"open","title":"feat(mcp-store): add Browserless to the MCP server catalog"},
 {"number":150536,"author":"Ppp2048","bot":false,"state":"open","title":"fix(cymbal): include message when frames are unusable and skip type-only matching"},
-{"number":150544,"author":"wangentong50-cmyk","bot":false,"state":"open","title":"fix(feature-flags): preserve large integers in payload editor"}
+{"number":150544,"author":"wangentong50-cmyk","bot":false,"state":"open","title":"fix(feature-flags): preserve large integers in payload editor"},
+{"number":150545,"author":"itssimon","bot":false,"state":"open","title":"fix(warehouse-sources): correct Apitally plan wording"},
+{"number":150546,"author":"Rohan-HC","bot":false,"state":"open","title":"fix(replay): use latest end time for network waterfall bars"},
+{"number":150547,"author":"shreyasinha1502","bot":false,"state":"open","title":"feat(data-viz): configurable box plot tooltip statistics"},
+{"number":150548,"author":"antcybersec","bot":false,"state":"open","title":"fix(replay): keep late web vitals with the page they measured"},
+{"number":150549,"author":"zip-fa","bot":false,"state":"open","title":"feat(cymbal): keep code variables on php stack frames"},
+{"number":150550,"author":"antcybersec","bot":false,"state":"open","title":"fix(persons): keep numeric text that would change as a number"},
+{"number":150551,"author":"Shubham-dev-stack","bot":false,"state":"open","title":"fix(trends): preserve leading zeros in breakdown labels (#150543)"},
+{"number":150553,"author":"mikemelen","bot":false,"state":"open","title":"feat(cdp): add grades.com destination template"},
+{"number":150554,"author":"HetSuhagiya","bot":false,"state":"open","title":"fix(funnels): include same-second conversions in step times"}
 ]}
