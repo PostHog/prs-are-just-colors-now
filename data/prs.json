@@ -1,4 +1,4 @@
-{"fetched":"2026-12-25T06:13:03.619Z","complete":true,"prs":[
+{"fetched":"2026-12-26T06:11:47.669Z","complete":true,"prs":[
 {"number":100000,"author":"veryayskiy","bot":false,"state":"merged","title":"fix: bk settings"},
 {"number":100001,"author":"sakce","bot":false,"state":"closed","title":"feat(games): add Ship It, a game about landing a pull request"},
 {"number":100002,"author":"posthog[bot]","bot":true,"state":"merged","title":"fix(linear): sync archived records instead of dropping them"},
@@ -45614,7 +45614,7 @@
 {"number":149360,"author":"Gilbert09","bot":false,"state":"closed","title":"feat(connector-gateway): isolate worker requests in child processes"},
 {"number":149361,"author":"charlesvien","bot":false,"state":"closed","title":"feat(tasks): tell codex runs to wait in long slices"},
 {"number":149362,"author":"Gilbert09","bot":false,"state":"closed","title":"feat(connector-gateway): add router auth, per-team limits and retries"},
-{"number":149363,"author":"Silthus","bot":false,"state":"draft","title":"chore(workflows): add the verify-workflows control cli"},
+{"number":149363,"author":"Silthus","bot":false,"state":"closed","title":"chore(workflows): add the verify-workflows control cli"},
 {"number":149364,"author":"TueHaulund","bot":false,"state":"merged","title":"refactor(replay-vision): share the posthog ai tool contracts"},
 {"number":149365,"author":"Gilbert09","bot":false,"state":"merged","title":"refactor(data-warehouse): route destination checks through the executor"},
 {"number":149366,"author":"edwinyjlim","bot":false,"state":"merged","title":"fix(wizard): explain a refused gateway token on cloud runs"},
@@ -45927,7 +45927,7 @@
 {"number":149702,"author":"trunk-io[bot]","bot":true,"state":"closed","title":"trunk-merge/pr-149312/eda25ffe-aae4-4576-996b-6ba0104cf2bd"},
 {"number":149703,"author":"Silthus","bot":false,"state":"merged","title":"refactor(workflows): extract Unlayer rich-text conversion and break import cycle"},
 {"number":149704,"author":"webjunkie","bot":false,"state":"merged","title":"chore(devex): add a patient caller for egress calls that may wait"},
-{"number":149705,"author":"Silthus","bot":false,"state":"draft","title":"fix(cdp): bound shared ses bucket copy debt and keep refill clock monotonic"},
+{"number":149705,"author":"Silthus","bot":false,"state":"closed","title":"fix(cdp): bound shared ses bucket copy debt and keep refill clock monotonic"},
 {"number":149706,"author":"claude[bot]","bot":true,"state":"closed","title":"fix(ci): fall back to the master schema artifact on a schema cache miss"},
 {"number":149707,"author":"trunk-io[bot]","bot":true,"state":"closed","title":"trunk-merge/pr-149443/eef6e4a8-cb61-4038-b5ba-b93eb5c7c48e"},
 {"number":149708,"author":"TueHaulund","bot":false,"state":"merged","title":"fix(replay): accept agent sort forms and extend api-key estimates"},
@@ -46667,5 +46667,12 @@
 {"number":150550,"author":"antcybersec","bot":false,"state":"open","title":"fix(persons): keep numeric text that would change as a number"},
 {"number":150551,"author":"Shubham-dev-stack","bot":false,"state":"open","title":"fix(trends): preserve leading zeros in breakdown labels (#150543)"},
 {"number":150553,"author":"mikemelen","bot":false,"state":"open","title":"feat(cdp): add grades.com destination template"},
-{"number":150554,"author":"HetSuhagiya","bot":false,"state":"open","title":"fix(funnels): include same-second conversions in step times"}
+{"number":150554,"author":"HetSuhagiya","bot":false,"state":"open","title":"fix(funnels): include same-second conversions in step times"},
+{"number":150555,"author":"Aayush-Raj-01","bot":false,"state":"closed","title":"fix(trends): use min/max identity seed in breakdown fold"},
+{"number":150556,"author":"HEMACHARANREDDY","bot":false,"state":"draft","title":"fix(plugins): preserve question marks within plugin URL queries"},
+{"number":150557,"author":"HEMACHARANREDDY","bot":false,"state":"open","title":"fix(warehouse): restore ClickHouse Arrow temporal column types"},
+{"number":150558,"author":"HEMACHARANREDDY","bot":false,"state":"draft","title":"fix(cdp): preserve fresh Customer.io identify properties"},
+{"number":150559,"author":"HEMACHARANREDDY","bot":false,"state":"draft","title":"fix(warehouse): recognize formatted Sheets incremental IDs"},
+{"number":150560,"author":"henesaud","bot":false,"state":"open","title":"fix(dashboards): clear filter chips when switching dashboard list tabs"},
+{"number":150561,"author":"thiteswapnil1212-hue","bot":false,"state":"open","title":"fix(notifications): give read toggle button an accessible name"}
 ]}
