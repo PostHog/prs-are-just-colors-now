@@ -1,4 +1,4 @@
-{"fetched":"2026-12-26T06:11:47.669Z","complete":true,"prs":[
+{"fetched":"2026-12-27T06:12:03.513Z","complete":true,"prs":[
 {"number":100000,"author":"veryayskiy","bot":false,"state":"merged","title":"fix: bk settings"},
 {"number":100001,"author":"sakce","bot":false,"state":"closed","title":"feat(games): add Ship It, a game about landing a pull request"},
 {"number":100002,"author":"posthog[bot]","bot":true,"state":"merged","title":"fix(linear): sync archived records instead of dropping them"},
@@ -46660,7 +46660,7 @@
 {"number":150536,"author":"Ppp2048","bot":false,"state":"open","title":"fix(cymbal): include message when frames are unusable and skip type-only matching"},
 {"number":150544,"author":"wangentong50-cmyk","bot":false,"state":"open","title":"fix(feature-flags): preserve large integers in payload editor"},
 {"number":150545,"author":"itssimon","bot":false,"state":"open","title":"fix(warehouse-sources): correct Apitally plan wording"},
-{"number":150546,"author":"Rohan-HC","bot":false,"state":"open","title":"fix(replay): use latest end time for network waterfall bars"},
+{"number":150546,"author":"Rohan-HC","bot":false,"state":"closed","title":"fix(replay): use latest end time for network waterfall bars"},
 {"number":150547,"author":"shreyasinha1502","bot":false,"state":"open","title":"feat(data-viz): configurable box plot tooltip statistics"},
 {"number":150548,"author":"antcybersec","bot":false,"state":"open","title":"fix(replay): keep late web vitals with the page they measured"},
 {"number":150549,"author":"zip-fa","bot":false,"state":"open","title":"feat(cymbal): keep code variables on php stack frames"},
@@ -46674,5 +46674,9 @@
 {"number":150558,"author":"HEMACHARANREDDY","bot":false,"state":"draft","title":"fix(cdp): preserve fresh Customer.io identify properties"},
 {"number":150559,"author":"HEMACHARANREDDY","bot":false,"state":"draft","title":"fix(warehouse): recognize formatted Sheets incremental IDs"},
 {"number":150560,"author":"henesaud","bot":false,"state":"open","title":"fix(dashboards): clear filter chips when switching dashboard list tabs"},
-{"number":150561,"author":"thiteswapnil1212-hue","bot":false,"state":"open","title":"fix(notifications): give read toggle button an accessible name"}
+{"number":150561,"author":"thiteswapnil1212-hue","bot":false,"state":"open","title":"fix(notifications): give read toggle button an accessible name"},
+{"number":150562,"author":"jackscotti","bot":false,"state":"open","title":"fix(agent): log a user message's length, not its text"},
+{"number":150564,"author":"beatrizaruksilva","bot":false,"state":"open","title":"Feat/bigquery partitioning granularity"},
+{"number":150565,"author":"Rohan-HC","bot":false,"state":"open","title":"fix(replay): use latest end time for network waterfall bars"},
+{"number":150566,"author":"Jehad123-lab","bot":false,"state":"open","title":"fix(hogvm): read toDate in UTC in Python and TypeScript VMs"}
 ]}
