@@ -1,4 +1,4 @@
-{"fetched":"2026-12-27T06:12:03.513Z","complete":true,"prs":[
+{"fetched":"2026-12-28T06:18:15.721Z","complete":true,"prs":[
 {"number":100000,"author":"veryayskiy","bot":false,"state":"merged","title":"fix: bk settings"},
 {"number":100001,"author":"sakce","bot":false,"state":"closed","title":"feat(games): add Ship It, a game about landing a pull request"},
 {"number":100002,"author":"posthog[bot]","bot":true,"state":"merged","title":"fix(linear): sync archived records instead of dropping them"},
@@ -32020,7 +32020,7 @@
 {"number":134710,"author":"trunk-io[bot]","bot":true,"state":"closed","title":"trunk-merge/pr-133645/334f6ba8-3669-4a84-a942-c6fcdf72eb19"},
 {"number":134711,"author":"trunk-io[bot]","bot":true,"state":"closed","title":"trunk-merge/pr-134304/f5a4c3ca-99c3-4901-a9a9-14f01bd27629"},
 {"number":134713,"author":"adboio","bot":false,"state":"merged","title":"fix(skills): speed up skill search with stored full-text vectors"},
-{"number":134714,"author":"andyzzhao","bot":false,"state":"draft","title":"feat(property-vals): add day-partitioned property_values_daily table"},
+{"number":134714,"author":"andyzzhao","bot":false,"state":"closed","title":"feat(property-vals): add day-partitioned property_values_daily table"},
 {"number":134715,"author":"rafaeelaudibert","bot":false,"state":"merged","title":"feat(cli): add hog upgrade and the update notice"},
 {"number":134716,"author":"trunk-io[bot]","bot":true,"state":"closed","title":"trunk-merge/pr-134668/750e640f-a225-4a8f-a691-ccc85e34b31b"},
 {"number":134717,"author":"trunk-io[bot]","bot":true,"state":"closed","title":"trunk-merge/pr-134493/7d0d3e89-8a7c-4521-97b2-db691e0b1886"},
@@ -46678,5 +46678,10 @@
 {"number":150562,"author":"jackscotti","bot":false,"state":"open","title":"fix(agent): log a user message's length, not its text"},
 {"number":150564,"author":"beatrizaruksilva","bot":false,"state":"open","title":"Feat/bigquery partitioning granularity"},
 {"number":150565,"author":"Rohan-HC","bot":false,"state":"open","title":"fix(replay): use latest end time for network waterfall bars"},
-{"number":150566,"author":"Jehad123-lab","bot":false,"state":"open","title":"fix(hogvm): read toDate in UTC in Python and TypeScript VMs"}
+{"number":150566,"author":"Jehad123-lab","bot":false,"state":"open","title":"fix(hogvm): read toDate in UTC in Python and TypeScript VMs"},
+{"number":150567,"author":"liywjl","bot":false,"state":"draft","title":"fix(flags): stop schedules skipping the day clocks go forward"},
+{"number":150568,"author":"liywjl","bot":false,"state":"draft","title":"fix(flags): keep the picked schedule time near clock changes"},
+{"number":150569,"author":"pundhiranshul","bot":false,"state":"closed","title":"fix(frontend): avoid prototype collisions in groupBy"},
+{"number":150570,"author":"pundhiranshul","bot":false,"state":"open","title":"fix(frontend): avoid prototype collisions in groupBy"},
+{"number":150571,"author":"pisaevv","bot":false,"state":"draft","title":"fix(trends): weight averages when merging breakdown values into other"}
 ]}
