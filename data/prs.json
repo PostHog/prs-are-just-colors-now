@@ -1,4 +1,4 @@
-{"fetched":"2026-12-31T06:13:11.350Z","complete":true,"prs":[
+{"fetched":"2027-01-01T06:14:01.116Z","complete":true,"prs":[
 {"number":100000,"author":"veryayskiy","bot":false,"state":"merged","title":"fix: bk settings"},
 {"number":100001,"author":"sakce","bot":false,"state":"closed","title":"feat(games): add Ship It, a game about landing a pull request"},
 {"number":100002,"author":"posthog[bot]","bot":true,"state":"merged","title":"fix(linear): sync archived records instead of dropping them"},
@@ -46715,5 +46715,15 @@
 {"number":150604,"author":"brightner","bot":false,"state":"open","title":"fix(frontend): open the tag editor from the keyboard"},
 {"number":150605,"author":"Anurag-S1ngh","bot":false,"state":"open","title":"fix(taxonomy): classify pageview title and navigation_type as PostHog properties"},
 {"number":150606,"author":"Anurag-S1ngh","bot":false,"state":"open","title":"fix(conversations): parse inbound From names containing commas"},
-{"number":150607,"author":"Anurag-S1ngh","bot":false,"state":"open","title":"fix(surveys): exclude archived responses from survey analysis tool"}
+{"number":150607,"author":"Anurag-S1ngh","bot":false,"state":"open","title":"fix(surveys): exclude archived responses from survey analysis tool"},
+{"number":150608,"author":"hiteshvijayhv","bot":false,"state":"open","title":"fix(customer-analytics): guard accounts refresh while loading"},
+{"number":150610,"author":"maajidify","bot":false,"state":"open","title":"fix(insights): make breakdown value pills copyable"},
+{"number":150611,"author":"maajidify","bot":false,"state":"open","title":"fix(insights): label series beyond 26 with spreadsheet-style letters"},
+{"number":150612,"author":"mkopacz-kpler","bot":false,"state":"draft","title":"fix(mcp): answer resources/templates/list with an empty list"},
+{"number":150613,"author":"Anurag-S1ngh","bot":false,"state":"open","title":"fix(hogql): treat empty group key as unset in set filters"},
+{"number":150614,"author":"Anurag-S1ngh","bot":false,"state":"open","title":"fix(conversations): keep forwarded requester with sender-domain colleagues"},
+{"number":150615,"author":"Anurag-S1ngh","bot":false,"state":"open","title":"chore(docker): exclude cache and env files from build contexts"},
+{"number":150616,"author":"Anurag-S1ngh","bot":false,"state":"open","title":"fix(oauth): let users switch accounts from authorize page"},
+{"number":150617,"author":"brightner","bot":false,"state":"draft","title":"fix(frontend): explain empty experiment breakdowns"},
+{"number":150618,"author":"kevin9327","bot":false,"state":"open","title":"docs: fix broken relative links in .claude/agents/code-reviewer.md"}
 ]}
