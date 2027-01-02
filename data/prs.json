@@ -1,4 +1,4 @@
-{"fetched":"2027-01-01T06:14:01.116Z","complete":true,"prs":[
+{"fetched":"2027-01-02T06:11:26.742Z","complete":true,"prs":[
 {"number":100000,"author":"veryayskiy","bot":false,"state":"merged","title":"fix: bk settings"},
 {"number":100001,"author":"sakce","bot":false,"state":"closed","title":"feat(games): add Ship It, a game about landing a pull request"},
 {"number":100002,"author":"posthog[bot]","bot":true,"state":"merged","title":"fix(linear): sync archived records instead of dropping them"},
@@ -46652,7 +46652,7 @@
 {"number":150518,"author":"Square-4","bot":false,"state":"open","title":"feat(activity): resize columns in explore events"},
 {"number":150523,"author":"praveenbabuspb","bot":false,"state":"closed","title":"fix(hog): give parallel symbol uploads time to share a slow link"},
 {"number":150526,"author":"basselsh02","bot":false,"state":"open","title":"fix(warehouse-sources): probe the MotherDuck merge key for duplicates"},
-{"number":150528,"author":"tonywonguf","bot":false,"state":"draft","title":"fix(alerts): flag a break from a flat baseline in the iqr detector"},
+{"number":150528,"author":"tonywonguf","bot":false,"state":"open","title":"fix(alerts): flag a break from a flat baseline in the iqr detector"},
 {"number":150529,"author":"Ayushsingh0002","bot":false,"state":"open","title":"fix(onboarding): correct laravel sdk setup instructions"},
 {"number":150531,"author":"v1r4t","bot":false,"state":"open","title":"fix(insights): show value labels on all series in trends charts"},
 {"number":150532,"author":"Ppp2048","bot":false,"state":"open","title":"fix(insights): keep long SQL breakdown tag close button visible"},
@@ -46725,5 +46725,11 @@
 {"number":150615,"author":"Anurag-S1ngh","bot":false,"state":"open","title":"chore(docker): exclude cache and env files from build contexts"},
 {"number":150616,"author":"Anurag-S1ngh","bot":false,"state":"open","title":"fix(oauth): let users switch accounts from authorize page"},
 {"number":150617,"author":"brightner","bot":false,"state":"draft","title":"fix(frontend): explain empty experiment breakdowns"},
-{"number":150618,"author":"kevin9327","bot":false,"state":"open","title":"docs: fix broken relative links in .claude/agents/code-reviewer.md"}
+{"number":150618,"author":"kevin9327","bot":false,"state":"open","title":"docs: fix broken relative links in .claude/agents/code-reviewer.md"},
+{"number":150619,"author":"Anurag-S1ngh","bot":false,"state":"open","title":"fix(mcp): keep merge-request tools read-only"},
+{"number":150620,"author":"Anurag-S1ngh","bot":false,"state":"open","title":"fix(llm-analytics): add flex pricing for gpt-6.2-sol"},
+{"number":150621,"author":"hiteshvijayhv","bot":false,"state":"draft","title":"fix(billing): use dark-mode surface token in empty state"},
+{"number":150622,"author":"praveenbabuspb","bot":false,"state":"open","title":"fix(exports): add breakdown values to retention exports"},
+{"number":150623,"author":"Anurag-S1ngh","bot":false,"state":"open","title":"fix(conversations): parse ticket tag filters consistently"},
+{"number":150624,"author":"mthburnsbarber-web","bot":false,"state":"open","title":"feat(mcp-store): add Utah Group Chat to server catalog"}
 ]}
